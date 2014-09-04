@@ -33,3 +33,15 @@
 
 **Gibbs sampler options:**      
 `--gibbs-iteration-scaling [60]` - scaling factor used to calculate number of Gibbs iterations (burn-in & sample-size) using: burn-in = 1000 + `<gibbs-iteration-scaling>` * number_of_candidates, sample-size = 10 * burn-in    
+
+
+## Output ##
+
+The Bayesembler outputs the assembly in Gene Annotation Format (GTF) as **assembly.gtf**. The individual elements of the *attribute* list in the GTF file are defined as follows:
+
+* *gene_id*: Splice-graph id.
+* *transcript_id*: Candidate id (unique across splice-graphs).
+* *transcript_confidence*: The fraction of Gibbs iterations a transcript was expressed.
+* *FPKM*: Mean abundance estimate normalized to effective transcript length and library size.
+* *FPKM_sd*: Standard deviation of the normalized abundance estimate.
+* *expected_count*: Expected paired-end read count.
