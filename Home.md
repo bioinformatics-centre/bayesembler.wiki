@@ -33,7 +33,7 @@ Important options include:
 ###Output
 Assembly in [Gene Annotation Format](http://genome.ucsc.edu/FAQ/FAQformat.html#format4) (GTF) as `assembly.gtf`.
 
-Please consult the [wiki](https://github.com/bioinformatics-centre/bayesembler/wiki) for additional options and information about the output.
+Please consult the [manual](https://github.com/bioinformatics-centre/bayesembler/wiki/Manual) for additional options and information about the output.
 
 ## Bug reports, help and feature requests
 Please use the [GitHub issue tracking system](https://github.com/bioinformatics-centre/bayesembler/issues) to report bugs and request help or new features. Please use [bayesembler@binf.ku.dk](mailto:bayesembler@binf.ku.dk) for private communication only.
