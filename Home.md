@@ -1,3 +1,4 @@
+# Bayesembler
 The Bayesembler is a Bayesian method for doing transcriptome assembly from RNA-seq data. A manuscript describing the method has been accepted for publication (a reference will follow here upon publication).
 
 ## Installing the Bayesembler
