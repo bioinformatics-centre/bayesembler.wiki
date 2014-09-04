@@ -35,8 +35,8 @@ Assembly in [Gene Annotation Format](http://genome.ucsc.edu/FAQ/FAQformat.html#f
 
 Please consult the [manual](https://github.com/bioinformatics-centre/bayesembler/wiki/Manual) for additional options and information about the output.
 
-## Bug reports, help and feature requests
-Please use the [GitHub issue tracking system](https://github.com/bioinformatics-centre/bayesembler/issues) to report bugs and request help or new features. Please use [bayesembler@binf.ku.dk](mailto:bayesembler@binf.ku.dk) for private communication only.
+## Bug reports, help and feature 
+The [GitHub issue tracking system](https://github.com/bioinformatics-centre/bayesembler/issues) can be used to report bugs and request help or new features. Please use [bayesembler@binf.ku.dk](mailto:bayesembler@binf.ku.dk) for private communication only.
 
 ## Citation and credits
 A manuscript describing the method has been accepted for publication; a reference to the paper will follow here as soon as it is published. The Bayesembler is being developed by Jonas Andreas Sibbesen, Lasse Maretty and Anders Krogh at the Bioinformatics Centre, a part of the [Section for Computational and RNA Biology](http://www1.bio.ku.dk/binf/) at the [University of Copenhagen](http://www.ku.dk/english).
