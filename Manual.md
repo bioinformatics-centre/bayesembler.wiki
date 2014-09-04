@@ -34,8 +34,8 @@
 **Gibbs sampler options:**      
 `--gibbs-iteration-scaling [60]` - scaling factor used to calculate number of Gibbs iterations (burn-in & sample-size) using: burn-in = 1000 + `<gibbs-iteration-scaling>` * number_of_candidates, sample-size = 10 * burn-in    
 
-
-
+  
+  
 ## Output ##
 
 The Bayesembler outputs the assembly in Gene Annotation Format (GTF) as **assembly.gtf**. The individual elements of the *attribute* list in the GTF file are defined as follows:
